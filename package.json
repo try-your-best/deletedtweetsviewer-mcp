@@ -5,7 +5,7 @@
   "type": "module",
   "mcpName": "com.deletedtweetsviewer/deletedtweetsviewer",
   "bin": {
-    "deletedtweetsviewer-mcp": "./bin/deletedtweetsviewer-mcp.js"
+    "deletedtweetsviewer-mcp": "bin/deletedtweetsviewer-mcp.js"
   },
   "files": [
     "bin",

@@ -431,7 +431,7 @@ test('static contract: package metadata, MIT license, and README links', async (
   assert.equal(PKG.homepage, 'https://deletedtweetsviewer.com/');
   assert.equal(PKG.repository?.url, 'git+https://github.com/try-your-best/deletedtweetsviewer-mcp.git');
   assert.equal(PKG.bugs?.url, 'https://github.com/try-your-best/deletedtweetsviewer-mcp/issues');
-  assert.equal(PKG.bin['deletedtweetsviewer-mcp'], './bin/deletedtweetsviewer-mcp.js');
+  assert.equal(PKG.bin['deletedtweetsviewer-mcp'], 'bin/deletedtweetsviewer-mcp.js');
 
   const requiredKeywords = [
     'mcp',
