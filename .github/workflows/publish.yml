@@ -9,7 +9,7 @@ permissions: {}
 
 jobs:
   publish:
-    name: Test and publish package
+    name: Test and stage publish package
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -23,6 +23,12 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '24'
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: Ensure npm CLI supports OIDC staged publishing
+        run: |
+          npm install -g 'npm@^11.15.0'
+          npm --version
 
       - name: Verify tag matches package.json version
         shell: bash
@@ -40,18 +46,5 @@ jobs:
       - name: Inspect package contents
         run: npm pack --dry-run
 
-      - name: Publish to npm with provenance
-        shell: bash
-        env:
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: |
-          if [ -n "$NPM_TOKEN" ]; then
-            echo "Auth mode: NPM_TOKEN"
-            trap 'rm -f "${RUNNER_TEMP}/.npmrc"' EXIT
-            printf '%s\n' "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" > "${RUNNER_TEMP}/.npmrc"
-            chmod 600 "${RUNNER_TEMP}/.npmrc"
-            export NPM_CONFIG_USERCONFIG="${RUNNER_TEMP}/.npmrc"
-          else
-            echo "Auth mode: OIDC trusted publishing"
-          fi
-          npm publish --provenance --access public
+      - name: Stage publish to npm via OIDC trusted publishing
+        run: npm stage publish
