@@ -1,6 +1,6 @@
 {
   "name": "deletedtweetsviewer-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency stdio-to-HTTP MCP bridge for Deleted Tweets Viewer — check public tweet accessibility and count archived tweets from any MCP client.",
   "type": "module",
   "mcpName": "com.deletedtweetsviewer/deletedtweetsviewer",
