@@ -1,0 +1,43 @@
+{
+  "name": "deletedtweetsviewer-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency stdio-to-HTTP MCP bridge for Deleted Tweets Viewer — check public tweet accessibility and count archived tweets from any MCP client.",
+  "type": "module",
+  "mcpName": "com.deletedtweetsviewer/deletedtweetsviewer",
+  "bin": {
+    "deletedtweetsviewer-mcp": "./bin/deletedtweetsviewer-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {},
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "twitter",
+    "x",
+    "wayback",
+    "wayback-machine",
+    "osint",
+    "archived-tweets",
+    "deleted-tweets"
+  ],
+  "homepage": "https://deletedtweetsviewer.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/try-your-best/deletedtweetsviewer-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/try-your-best/deletedtweetsviewer-mcp/issues"
+  },
+  "author": "Deleted Tweets Viewer",
+  "license": "MIT"
+}
