@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](https://nodejs.org/)
+[![deletedtweetsviewer-mcp MCP server](https://glama.ai/mcp/servers/try-your-best/deletedtweetsviewer-mcp/badges/score.svg)](https://glama.ai/mcp/servers/try-your-best/deletedtweetsviewer-mcp)
 
 Zero-dependency stdio-to-HTTP bridge for the public [Deleted Tweets Viewer](https://deletedtweetsviewer.com/) MCP server.
 
